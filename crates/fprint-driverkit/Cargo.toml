@@ -41,7 +41,7 @@ serde = { version = "1", features = ["derive"] }
 # The `.cassette` on-disk form: pretty JSON with hex byte payloads, human-diffable in a review.
 serde_json = "1"
 # Parsing a `.pcapng` USB capture (Wireshark/usbmon/USBPcap export) into a session on `fpdev import`.
-pcap-file = "2"
+pcap-file = "3"
 # Decoding a captured frame to a PNG and reading raw pixel buffers on `fpdev frame`.
 image = "0.25"
 # Drawing minutiae markers, orientation ticks, and glyphs onto a diagnostic overlay (`image` 0.25).
